@@ -1,6 +1,5 @@
 <?php
 class Af_Img_PlaceHolders extends Plugin {
-	private $host;
 
 	function about() {
 		return array(null,
@@ -9,7 +8,7 @@ class Af_Img_PlaceHolders extends Plugin {
 	}
 
 	function init($host) {
-		$this->host = $host;
+		//
 	}
 
 	function get_js() {
